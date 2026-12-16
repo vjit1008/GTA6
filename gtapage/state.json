@@ -1,26 +1,26 @@
 {
  "history": [],
  "news_seen": [],
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "slots": [
   {
-   "t": "08:06",
-   "fmt": "reel",
+   "t": "08:31",
+   "fmt": "poster",
    "done": true
   },
   {
-   "t": "11:57",
-   "fmt": "poster",
-   "done": false
-  },
-  {
-   "t": "18:09",
-   "fmt": "poster",
-   "done": false
-  },
-  {
-   "t": "21:38",
+   "t": "13:06",
    "fmt": "carousel",
+   "done": false
+  },
+  {
+   "t": "17:43",
+   "fmt": "poster",
+   "done": false
+  },
+  {
+   "t": "21:54",
+   "fmt": "reel",
    "done": false
   }
  ]
