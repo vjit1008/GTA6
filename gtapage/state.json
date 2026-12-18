@@ -1,26 +1,26 @@
 {
  "history": [],
  "news_seen": [],
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "slots": [
   {
-   "t": "09:30",
-   "fmt": "reel",
-   "done": true
-  },
-  {
-   "t": "12:53",
+   "t": "08:32",
    "fmt": "poster",
-   "done": true
+   "done": false
   },
   {
-   "t": "18:19",
+   "t": "13:11",
    "fmt": "carousel",
    "done": false
   },
   {
-   "t": "22:29",
+   "t": "18:25",
    "fmt": "poster",
+   "done": false
+  },
+  {
+   "t": "20:09",
+   "fmt": "reel",
    "done": false
   }
  ]
